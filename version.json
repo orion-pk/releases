@@ -1,21 +1,21 @@
 ﻿{
-    "version":  "0.1.7",
-    "pub_date":  "2026-11-14T12:11:03Z",
-    "url":  "https://github.com/orion-pk/releases/releases/download/medicare-v0.1.7/medicare-windows-setup-0.1.7.exe",
-    "sha256":  "48d1dc0265684ca41cad441364b2789e169a1d73f709a69e59aa8e4c009020f2",
-    "notes":  "Medicare Release 0.1.7",
+    "version":  "1.0.0",
+    "pub_date":  "2026-12-22T18:22:13Z",
+    "url":  "https://github.com/orion-pk/releases/releases/download/medicare-v1.0.0/medicare-windows-setup-1.0.0.exe",
+    "sha256":  "cdce17cfb1d9cf65667ceeca19e7555f1833f5b6e7dc741df6d6b22f41c9551a",
+    "notes":  "Medicare Release 1.0.0",
     "windows":  {
-                    "version":  "0.1.7",
-                    "pub_date":  "2026-11-14T12:11:03Z",
-                    "url":  "https://github.com/orion-pk/releases/releases/download/medicare-v0.1.7/medicare-windows-setup-0.1.7.exe",
-                    "sha256":  "48d1dc0265684ca41cad441364b2789e169a1d73f709a69e59aa8e4c009020f2",
-                    "notes":  "Medicare Windows Release 0.1.7"
+                    "version":  "1.0.0",
+                    "pub_date":  "2026-12-22T18:22:13Z",
+                    "url":  "https://github.com/orion-pk/releases/releases/download/medicare-v1.0.0/medicare-windows-setup-1.0.0.exe",
+                    "sha256":  "cdce17cfb1d9cf65667ceeca19e7555f1833f5b6e7dc741df6d6b22f41c9551a",
+                    "notes":  "Medicare Windows Release 1.0.0"
                 },
     "android":  {
-                    "version":  "0.1.7",
-                    "pub_date":  "2026-11-14T12:11:03Z",
-                    "url":  "https://github.com/orion-pk/releases/releases/download/medicare-v0.1.7/medicare-android-0.1.7.apk",
-                    "sha256":  "9bcf1ba578f903b6df495a72e623a19162c958f41a49fd0efcfb40869f0d179c",
-                    "notes":  "Medicare Android Release 0.1.7"
+                    "version":  "1.0.0",
+                    "pub_date":  "2026-12-22T18:22:13Z",
+                    "url":  "https://github.com/orion-pk/releases/releases/download/medicare-v1.0.0/medicare-android-1.0.0.apk",
+                    "sha256":  "11896ca667d16b4de48de0301b0fb4f3fee882975fc1f4780eb94ed6b9c0f5fe",
+                    "notes":  "Medicare Android Release 1.0.0"
                 }
 }
